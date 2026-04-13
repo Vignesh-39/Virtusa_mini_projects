@@ -36,7 +36,7 @@ FareCalc is a backend Python script for CityCab, a ride-sharing startup. It calc
 1. Open terminal/command prompt in the project directory
 2. Run the script:
    ```bash
-   python areCalc.py
+   python FareCalc.py
    ```
 
 3. Follow the prompts:
