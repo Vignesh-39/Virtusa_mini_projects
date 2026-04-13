@@ -1,0 +1,36 @@
+John Doe
+john.doe@email.com | +91-9876543210
+
+EDUCATION
+B.Tech in Computer Science – ABC University, 2024
+CGPA: 8.4 / 10
+
+TECHNICAL SKILLS
+Languages   : Python, Java, SQL
+Frameworks  : Django, Flask, Scikit-Learn
+Tools       : Git, GitHub, Docker, VS Code, Jupyter
+Databases   : MySQL, MongoDB
+Concepts    : REST API, Machine Learning, Data Analysis, NLP, OOP
+
+PROJECTS
+1. Sentiment Analysis Tool
+   - Built a text sentiment classifier using Python, NLTK and Scikit-Learn
+   - Achieved 88% accuracy on the IMDB dataset
+
+2. Student Management Web Application
+   - Developed using Django (Python) + MySQL + Bootstrap
+   - Features: CRUD operations, login/auth, report export
+
+INTERNSHIP
+Data Science Intern – XYZ Analytics Pvt. Ltd.  (Jan 2024 – Apr 2024)
+- Worked on customer churn prediction using Scikit-Learn and Pandas
+- Built interactive dashboards using Matplotlib and Seaborn
+
+CERTIFICATIONS
+- Python for Data Science – Coursera
+- Machine Learning – Andrew Ng (Coursera)
+- SQL for Data Analysis – Udemy
+
+ACHIEVEMENTS
+- Ranked 3rd in college-level coding hackathon
+- Open-source contributor on GitHub (50+ stars)
